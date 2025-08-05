@@ -230,6 +230,12 @@ if (isset($_GET['logout'])) {
                                           placeholder="Describe what you'll use this equipment for..."><?php echo isset($_POST['purpose']) ? htmlspecialchars($_POST['purpose']) : ''; ?></textarea>
                             </div>
 
+                             <!-- Contact Information -->
+                             <div class="mb-3">
+                                <label class="form-label">Contact Information *</label>
+                                <input type="text" class="form-control" name="contact" placeholder="Enter your contact details (e.g., phone or email)" required>
+                            </div>
+
                             <!-- Date Range -->
                             <div class="mb-3">
                                 <label class="form-label">Borrowing Date *</label>

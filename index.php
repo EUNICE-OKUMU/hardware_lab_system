@@ -49,7 +49,9 @@ if (isset($_GET['logout'])) {
     <title>Hardware Lab Management System</title>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.1.3/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
     <link rel ="stylesheet" href="index.css">
+    
 </head>
 <body>
     <!-- Navigation -->
@@ -240,8 +242,15 @@ if (isset($_GET['logout'])) {
         <div class="container text-center">
             <p class="text-muted mb-0">
                 <i class="fas fa-tools me-2"></i>Hardware Lab Management System | 
-                <a href="login.php" class="text-decoration-none">Login</a>
+                <a href="login.php" class="text-decoration-none">Admin Login</a>
             </p>
+            <p class="text-muted mt-2">
+    <i class="fas fa-envelope me-2"></i>Email: 
+    <a href="mailto:ssthelpdesk@usiu.ac.ke" class="text-decoration-none">ssthelpdesk@usiu.ac.ke</a> |
+    <i class="fas fa-phone me-2"></i>Phone: +254 730 116 000 |
+    <i class="fas fa-phone-alt me-2"></i>Landline: 192 |
+    <i class="fas fa-map-marker-alt me-2"></i>Address: Lillian K. Beam Building
+</p>
         </div>
     </footer>
 
